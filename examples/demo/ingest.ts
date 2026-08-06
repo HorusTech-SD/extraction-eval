@@ -32,6 +32,22 @@ export function pdfToText(pdfPath: string, outPath: string): void {
   execFileSync("pdftotext", ["-layout", pdfPath, outPath], { stdio: "pipe" });
 }
 
+/**
+ * Normalizes away the only thing poppler versions disagree on: how many blank
+ * lines and form feeds land around a page break. Leading whitespace is
+ * preserved — on `-layout` output that whitespace *is* the column geometry,
+ * which is the property the corpus exists to exercise.
+ */
+export function normalizeLayoutText(text: string): string {
+  return text
+    .replace(/\r\n/g, "\n")
+    .replace(/\f/g, "\n")
+    .split("\n")
+    .map((line) => line.replace(/\s+$/, ""))
+    .filter((line) => line.length > 0)
+    .join("\n");
+}
+
 export function hasPdftotext(): boolean {
   try {
     execFileSync("pdftotext", ["-v"], { stdio: "pipe" });
