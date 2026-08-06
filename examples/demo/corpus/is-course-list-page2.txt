@@ -1,0 +1,22 @@
+Federal Emergency Management Agency
+Emergency Management Institute — Independent Study Program (IS)
+ISP Course List, page 2 of 9
+
+Course Code | Course Title | CEUs
+IS-100.c | Introduction to the Incident Command System, ICS 100 - (6/25/2018) | 0.2
+IS-102.c | Preparing for Federal Disaster Operations: FEMA Response Partners - (10/31/2013) | 0.1
+IS-111.a | Livestock in Disasters - (10/31/2013) | 0.4
+IS-120.c | An Introduction to Exercises - (2/12/2018) | 0.3
+IS-130.a | How to be an Exercise Evaluator - (2/12/2018) | 0.3
+IS-144.a | TERT Basic Course - (6/3/2021) | 0.3
+IS-200.c | Basic Incident Command System for Initial Response, ICS-200 - (3/11/2019) | 0.4
+IS-201.a | Forms Used for the Development of the Incident Action Plan and Incident Management - (5/17/2024) | 0.4
+IS-212.b | Introduction to Unified Hazard Mitigation Assistance (HMA) - (12/7/2015) | 0.3
+IS-230.e | Fundamentals of Emergency Management - (6/15/2021) | 0.6
+IS-235.c | Emergency Planning - (12/15/2015) | 0.5
+IS-236 | Introduction to Deliberate Planning - (3/20/2025) | 0.5
+IS-238 | Critical Concepts of Supply Chain Flow and Resilience - (6/8/2022) | 0.2
+IS-240.c | Leadership and Influence - (8/13/2021) | 0.3
+IS-241.c | Decision Making and Problem Solving - (8/13/2021) | 0.2
+
+Source: FEMA Emergency Management Institute, https://training.fema.gov/is/crslist.aspx

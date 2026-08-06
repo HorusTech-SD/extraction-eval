@@ -1,0 +1,758 @@
+{
+  "name": "extraction-eval-demo",
+  "version": "2.0.0",
+  "createdAt": "2026-07-31T00:00:00Z",
+  "splits": {
+    "9e4d57b62be5e12ff2bc8861a5be891b331794ff372f070524e99f94c08ef25c": "train",
+    "b4c885e9bc1ab6f35e8bb79f773b649d42360ff98fa93d3c0397f6b7a85b7f1c": "train",
+    "febdca659c61e47b599382ce3baf53cad56758a5ea10d373711f769f89044fc1": "train",
+    "4c316feb1c42ab28aaba4c9ba640d31746ac2a90e1b174037dc77eea22061a32": "eval",
+    "8614a747e62f4dde73ab61ad52da60e3e33cd952b76b451c7efc28b8c4c947c9": "eval",
+    "b3e4512e2c1bd37748df66c1947631e2d32aaef13bd37a50c6bb7a875d529665": "train",
+    "75303467c30a8d0b460a54ccd956b305bbe438fb4832861cef7e61ac8a60b973": "eval",
+    "ab2be4c20c0161b0f3c3e6891e6c986e3556258301f67f98ab3060dc2e3b619b": "train"
+  },
+  "documents": [
+    {
+      "contentHash": "9e4d57b62be5e12ff2bc8861a5be891b331794ff372f070524e99f94c08ef25c",
+      "source": "corpus/au-acsc-courses.txt",
+      "content": "Course Descriptions: MMOAS\n\n\n                                                                                                                                ACSC\nJO5510 Joint Air Operations                                                                                 1 Credit Hour\nThe Joint Air Primer course educates officers and civilians in the fundamental concepts, principles, and doctrine\nrequired to publish the air portion of the joint/combined campaign plan. There are four areas of instruction built\naround specific learning objectives: air component planning fundamentals, the Joint Planning Process for Air ( JPPA),\nwhich incorporates operational design, the air component planning exercise, and a writing practicum.\n\nMT5520 Foundations of Military Theory                                                                      3 Credit Hours\nFoundations of Military Theory introduces military theory, addressing both the nature and character of war. It examines the\ntheoretical writings of classical military theorists, as well as the evolution of warfare and military thought over the last\ntwo centuries. The course explores several of the most outstanding historical cases of military innovation, assessing the\nutility of military theories across the military domains and the range of military operations. In applying military theory\nto contemporary security challenges, students will be able to better anticipate and respond to operational\nproblems throughout the continuum of competition in this age of strategic competition.\n\nLP5510 Leadership and the Profession of Arms                                                               3 Credit Hours\nThis course seeks to produce self-aware graduates with increased capacity to lead ethically, understand organizational\nbehavior, and excel in complex and novel circumstances. In the first phase, students conduct guided inquiry into their\nown nature as leaders, and in three subsequent phases they investigate skills critical to tomorrow’s leadership demands, with\nspecial emphasis on the context of great power competition. In the final phase of this course, students will apply\nleadership studies through analysis of organizational culture and organizational leadership. The course will familiarize\nstudents with principles of creativity, innovation, and design methodology and how they relate to military adaptation.\nStudents will understand and analyze how leadership studies informs decision-making in the profession of arms.\n\nAO5520 Airpower Strategy and Operations                                                                    3 Credit Hours\nAirpower Strategy and Operations examines the emergence and development of airpower as a strategic and operational\ninstrument across the competition continuum. This course analyzes the development of key ideas, capabilities,\norganizations, practices, and limitations that framed the conduct of air warfare in the twentieth century as airmen\nadapted and innovated rapidly in the air domain. The course shows how these events continue to inform debates about\nairpower’s purpose, utility, and effectiveness. Course readings, lectures, and seminar discussions will cultivate adaptive\nleaders and critical airpower thinkers by challenging officers to improve their ability to lead in complex, uncertain times\nwhile making ethical decisions with the ultimate goal of applying airpower in a joint context to serve national strategic\nobjectives.\n\nNS5510 National Security                                                                                   3 Credit Hours\nInternational Security provides a comprehensive overview of the context in which states and non-state actors engage\nthe international community, employ their instruments of power, and pursue their interests. The course introduces\ntraditional paradigms of International Relations (IR) to provide a foundation for considering great power competition\nover time, and the current opportunities and challenges to U.S. policy in the emerging strategic environment. These\ncourse concepts are then applied to U.S. near-peer competitors and other strategic security concerns including China,\nRussia, Iran, North Korea, and non-state challenges. Students develop interpretations and responses to international\nsecurity issues systematically. The course allows students the opportunity to cultivate and refine skills for advising\nsenior leaders on meeting future security threats.\n\n\n\n\n                                                                                                             AU-10 | 29\n\f       CW5520 Contemporary and Emerging Warfare                                                                   3 Credit Hours\n\n\nACSC\n       Contemporary and Emerging Warfare fosters critical thinking about modern warfare, airpower, joint operations,\n       strategic guidance, and 21st century operational environments. It examines the capabilities and limitations of airpower\n       in contemporary and emerging conflicts and gives students an understanding of how the modern joint force operates\n       in all domains of war. The course provides an in-depth analysis of contemporary conflict as well as friendly and\n       adversary military capabilities, modern theories of war, and methods of employment. The course is routinely updated\n       to ensure that emerging technologies, operational concepts, and strategic challenges are integrated to meet the needs\n       of future commanders and staff officers.\n\n       LC5520 Leadership in Command                                                                               2 Credit Hours\n       This course seeks to produce self-aware graduates with increased capacity to lead ethically, understand organizational\n       behavior, and excel in complex and novel circumstances. In the first phase, students conduct guided inquiry into their\n       own nature as leaders, and in three subsequent phases they investigate skills critical to tomorrow’s leadership demands, with\n       special emphasis on the context of great power competition.\n\n       JC5520 Joint Campaigning                                                                                   6 Credit Hours\n       The Joint Campaigning ( JC) course is designed to demonstrate, at the operational level, how the U.S. Joint force\n       organizes, deploys, employs, sustains, and redeploys military capabilities in support of national interests across the\n       range of military operations in an era of Strategic Competition. The primary purpose of the JC course is to comprehend\n       and analyze how we, the Joint force, go to war and prevail. The course will equip military and interagency professionals with\n       skills to articulate and influence the application of the military instrument of power, to provide commanders with\n       options for the use of military force in support of national interests. Understanding operational art and design is\n       essential for the military professional, no matter their specialty. Understanding operational context and strategic goals\n       are necessary to properly plan and execute military operations in the modern geopolitical arena where Russia, China,\n       and other state and non-state adversaries shape a continuum of competition in the international system. It is also\n       imperative to understand how the U.S. military uses the Joint Planning Process to solve operational problems in a\n       volatile, uncertain, complex, or ambiguous environment.\n\n       WG5510 Wargame                                                                                              1 Credit Hour\n       The capstone Wargame course allows students to execute their selected COA from JC’s Pacific Endeavor Exercise\n       against an adaptive adversary. Students will deepen their operational problem-solving skills while analyzing challenges and\n       opportunities facing the military instrument in the continuum of competition, conflict, and war in the 21st century.\n\n\n\n\n       30 | AIR UNIVERSITY CATALOG\n\f"
+    },
+    {
+      "contentHash": "b4c885e9bc1ab6f35e8bb79f773b649d42360ff98fa93d3c0397f6b7a85b7f1c",
+      "source": "corpus/fema-is-100c.md",
+      "content": "# IS-100.C: Introduction to the Incident Command System, ICS 100\n\nCourse Overview\nICS 100, Introduction to the Incident Command System, introduces the Incident Command System (ICS) and provides the foundation for higher level ICS training. This course describes the history, features and principles, and organizational structure of the Incident Command System. It also explains the relationship between ICS and the National Incident Management System (NIMS).\nThe Emergency Management Institute developed its ICS courses collaboratively with:\nNational Wildfire Coordinating Group (NWCG)\nU.S. Department of Agriculture\nUnited States Fire Administration’s National Fire Programs Branch\nCourse Objectives:\nAt the completion of this course, you should be able to:\nExplain the principles and basic structure of the Incident Command System (ICS).\nDescribe the NIMS management characteristics that are the foundation of the ICS.\nDescribe the ICS functional areas and the roles of the Incident Commander and Command Staff.\nDescribe the General Staff roles within ICS.\nIdentify how NIMS management characteristics apply to ICS for a variety of roles and discipline areas.\nPrerequisites\nNone\nCEUs:\n0.2\nCourse Length:\n2 hours\n"
+    },
+    {
+      "contentHash": "febdca659c61e47b599382ce3baf53cad56758a5ea10d373711f769f89044fc1",
+      "source": "corpus/fema-is-700b.md",
+      "content": "# IS-700.B: An Introduction to the National Incident Management System\n\nCourse Overview\nThis course provides an overview of the National Incident Management System (NIMS). The National Incident Management System defines the comprehensive approach guiding the whole community - all levels of government, nongovernmental organizations (NGO), and the private sector - to work together seamlessly to prevent, protect against, mitigate, respond to, and recover from the effects of incidents. The course provides learners with a basic understanding of NIMS concepts, principles, and components.\nCourse Objectives:\nAt the end of this course, students will be able to:\nDescribe and identify the key concepts, principles, scope, and applicability underlying NIMS.\nDescribe activities and methods for managing resources.\nDescribe the NIMS Management Characteristics.\nIdentify and describe Incident Command System (ICS) organizational structures.\nExplain Emergency Operations Center (EOC) functions, common models for staff organization, and activation levels.\nExplain the interconnectivity within the NIMS Management and Coordination structures: ICS, EOC, Joint Information System (JIS), and Multiagency Coordination Groups (MAC Groups).\nIdentify and describe the characteristics of communications and information systems, effective communication, incident information, and communication standards and formats.\nPrimary Audience\nThe course is intended for a wide audience of personnel which includes government executives, private-sector and nongovernmental organization (NGO) leaders, and emergency management practitioners, senior elected and appointed leaders, such as Federal department or agency heads, State Governors, mayors, tribal leaders, and city or county officials and other individuals with emergency management responsibilities including prevention, protection, response, recovery and mitigation.\nPrerequisites\nnone\nCEUs:\n0.4\nCourse Length:\n3.5 hours\n"
+    },
+    {
+      "contentHash": "4c316feb1c42ab28aaba4c9ba640d31746ac2a90e1b174037dc77eea22061a32",
+      "source": "corpus/haskell-courses.txt",
+      "content": "ACCT 203 Financial Accounting                             AIS 110 History of North American Indian\n(3 credit hours)                                          Tribes (3 credit hours)\nThe study of the theories of accounting                   Introductory survey of the origin, evolution,\nvaluation, their effect on the financial condition        and distribution of Indians throughout North\nof a business and the analysis and presentation           America, location of tribes in historic times,\nof the financial data in the journal, ledger              their relationships to one another, and their\nand financial statements according to GAAP                responses to white penetration of the continent.\n(Generally Accepted Accounting Principles).               Emphasis on American Indian leadership and\nPrerequisite(s): MATH 101 and ENGL 101.                   major contributions of American Indian people\n                                                          to American society.\nACCT 204 Managerial Accounting (3\ncredit hours)                                             AIS 240 The Boarding School Experience (3\nA study of partnership and corporate capital              credit hours)\nstructures and related reporting requirements.            Surveys the origin and impact of the boarding\nThis course also develops a framework for the             schools established for Native youth beginning\ndecision-making processes of management by                by the 17th century. Explores colonial influences,\npresenting cash flow statements, the ratios used          federal Indian policies, traditional education,\nin the analysis of financial statements, and the          student experiences and other key factors.\nbasic principles of accounting in manufacturing.          Prerequisite(s): AIS 102 or AIS 110.\nPrerequisite(s): MATH 101, ENGL 101, and ACCT\n                                                          AIS 270 History of North American Indian\n203.\n                                                          Tribes (3 credit hours)\n                                                          The course examines the interactions between\nACCT 302 Cost Accounting (3 credit hours)\n                                                          Indigenous peoples, Spaniards, Mexicans, and Euro\nThe study of an accountant’s role in an\n                                                          Americans, and it will emphasize themes and issues\norganization and of the manager’s decisions\n                                                          concerning colonialism, race and ethnicity, gender,\nbased on cost accounting systems. Topics\n                                                          economics, the natural environment, and violence.\ninclude cost-volume-profit relationships, job and\n                                                          Prerequisite(s): AIS 102 or HIST 101 or HIST 102.\nprocess-based costing, standard costs, master\nand flexible budgets, performance evaluation,             AIS 291 Vine Deloria, Jr.: Indigenous\nand differential and capital investment analysis.         Iconoclast (3 credit hours)\nPrerequisite(s): MATH 101, ENGL 101, ACCT 203,            This course will offer a critical survey of the major\nand ACCT 204.                                             contributions of arguably the most significant\n                                                          American Indian thinker in the 20th century. The\nAIS 102 American Indian Issues I (3 credit                course will challenge students to understand,\nhours)                                                    analyze and critically explore Deloria’s key ideas.\nAn overview of current and historical issues              Prerequisite: ENGL 101.\nwhich have resulted in policies and regulations\naffecting American Indians and Alaska                     AIS 301 Native/Western Views of Nature\nNatives. The issues include: education, treaties,         (3 credit hours)\nsovereignty and self- determination, religions,           Native and Western Views of Nature examines\nnatural resources, legislation, jurisdiction,             the convergences and divergences between\nreservation and/or urban status, federal trust            Western and Indigenous North American\nrelationship, tribal economics and enterprises,           perceptions, attitudes and practices with\nAmerican Indian policy, federal recognition, and          respect to the natural world.\ncurrent issues both regional and local.\n\n\n\n                                                     85\n\fThe course consists of a comparative                        analysis of early 20th century government policy\nexamination of the institution of modern                    and history is paralleled with oral history\nWestern Science and what scholars today                     interviews from the Haskell Indian Nations Oral\nrecognize as traditional ecological or                      History Project. Prerequisite: AIS 110.\nenvironmental knowledge (TEK). The course\n                                                            AIS 313 Indigenous American Experience\nsuggests that some viable and reliable\n                                                            since 1890 (3 credit hours)\nknowledge can be gained by serious\n                                                            This course provides for an extended study of\nexamination of the practices and methods of\n                                                            North American Indigenous peoples in the post\nknowledge acquisition of native peoples. It also\n                                                            1890 era. The course will explore the social/\nsuggests Native peoples may be less at odds\n                                                            cultural experience of Indigenous peoples\nwith some developments in contemporary\n                                                            through their own histories, government policy,\nWestern science, than Western scientists trained\n                                                            economics, and tribal sovereignty perspectives.\na generation or two ago. Prerequisite: BIOL 101.\n                                                            Prerequisite: AIS 110.\nAIS 311 Introduction to American Indian\n                                                            AIS 320 Environmental Protection in Indian\nStudies: American Indian Issues II\n                                                            Country (3 credit hours)\n(3 credit hours)\n                                                            Examines the nature and scope of tribal\nIntroduces students to the American Indian\n                                                            sovereignty and the interplay between tribal\nstudies (AIS) discipline, but also challenges the\n                                                            sovereignty, environmental protection, and tribal\nstandard assumptions and practice the discipline\n                                                            culture. Criteria to consider when developing\nhas about research, academic writing, education,\n                                                            tribal environmental protection programs and\nand critical thinking. Students will look at a) what\n                                                            key environmental issues facing tribes will be\nhas gone on before and is currently happening\n                                                            studies throughout the semester. Prerequisite(s):\nin AIS; b) what can happen (posing questions\n                                                            Junior or Senior standing and American Indian\nand alternatives to standard academic and AIS\n                                                            Studies major.\napproaches and practices); and c) what should\nhappen (individual/student responsibility and               AIS 321 Human Behavior in American Indian\naction). By developing an understanding of the              Communities (3 credit hours)\nhistorical context that has produced the modern             Course examines human behavior issues\nday AIS discipline, students will be able to                within American Indian communities using\ndevelop skills and knowledge in critical thinking           a social system approach. The course will\nand writing that will enable them to address                provide students with a frame of reference for\ncurrent issues facing the AIS discipline and                understanding the effect of social, political and\nany American Indian pursuing an academic                    cultural dynamics on the behavior of Indigenous\ndegree. Prerequisite(s): AIS 102 or AIS 110 and             people and the overall functioning of social\nIndigenous and American Indian Studies major.               structures within First Nations communities. This\n                                                            course will increase student’s understanding of\nAIS 312 American Indian Experience in the\n                                                            human behavior and provide a base for effective\n20th Century (3 credit hours)\n                                                            social work practice. Prerequisite(s) SW 101 and\nA sophomore/junior level course providing\n                                                            SW 110 or SW 201.\nstudents with the opportunity to experience\nhistory as told by American Indian elders                   AIS 322 Introduction to Research Methods\nrepresenting diverse geographic regions                     in American Indian Studies (3 credit hours)\nand tribal traditions. This course provides an              This introductory course on research\nextended study of American Indians in the                   examines trends and histories of research and\ntwentieth century using a “contextualized                   assists students in enhancing their critical\nchronology” approach in which a rigorous                    and ethical literacy skills through the close\n                                                       86\n\f"
+    },
+    {
+      "contentHash": "8614a747e62f4dde73ab61ad52da60e3e33cd952b76b451c7efc28b8c4c947c9",
+      "source": "corpus/is-course-list-page1.txt",
+      "content": "Federal Emergency Management Agency\nEmergency Management Institute — Independent Study Program (IS)\nISP Course List, page 1 of 9\n\nCourse Code | Course Title | CEUs\nIS-5.a | An Introduction to Hazardous Materials - (10/31/2013) | 1\nIS-10.a | Animals in Disasters: Awareness and Preparedness - (10/2/2015) | 0.4\nIS-11.a | Animals in Disasters: Community Planning - (10/2/2015) | 0.4\nIS-13 | NDEMU Conduct and Behavior - (4/26/2024) | 0\nIS-15.b | Special Events Contingency Planning for Public Safety Agencies - (10/31/2013) | 0.4\nIS-26 | Guide to Points of Distribution - (8/11/2010) | 0.4\nIS-27 | Orientation to FEMA Logistics - (10/31/2013) | 0.4\nIS-29.a | Public Information Officer Awareness - (8/5/2019) | 0.7\nIS-30.b | Mitigation eGrants System for the Subgrant Applicant - (1/10/2018) | 0.3\nIS-31.b | Mitigation eGrants System for the Applicant - (1/10/2018) | 0.5\nIS-36.a | Preparedness for Child Care Providers - (10/1/2021) | 0.2\nIS-42.a | Social Media in Emergency Management - (8/24/2021) | 0.3\nIS-45 | Continuous Improvement (CI) Overview - (7/13/2020) | 0.1\nIS-66 | Preparing the Nation for Space Weather Events - (9/19/2022) | 0.2\nIS-75 | Military Resources in Emergency Management - (2/25/2011) | 0.2\n\nSource: FEMA Emergency Management Institute, https://training.fema.gov/is/crslist.aspx\n"
+    },
+    {
+      "contentHash": "b3e4512e2c1bd37748df66c1947631e2d32aaef13bd37a50c6bb7a875d529665",
+      "source": "corpus/is-course-list-page2.txt",
+      "content": "Federal Emergency Management Agency\nEmergency Management Institute — Independent Study Program (IS)\nISP Course List, page 2 of 9\n\nCourse Code | Course Title | CEUs\nIS-100.c | Introduction to the Incident Command System, ICS 100 - (6/25/2018) | 0.2\nIS-102.c | Preparing for Federal Disaster Operations: FEMA Response Partners - (10/31/2013) | 0.1\nIS-111.a | Livestock in Disasters - (10/31/2013) | 0.4\nIS-120.c | An Introduction to Exercises - (2/12/2018) | 0.3\nIS-130.a | How to be an Exercise Evaluator - (2/12/2018) | 0.3\nIS-144.a | TERT Basic Course - (6/3/2021) | 0.3\nIS-200.c | Basic Incident Command System for Initial Response, ICS-200 - (3/11/2019) | 0.4\nIS-201.a | Forms Used for the Development of the Incident Action Plan and Incident Management - (5/17/2024) | 0.4\nIS-212.b | Introduction to Unified Hazard Mitigation Assistance (HMA) - (12/7/2015) | 0.3\nIS-230.e | Fundamentals of Emergency Management - (6/15/2021) | 0.6\nIS-235.c | Emergency Planning - (12/15/2015) | 0.5\nIS-236 | Introduction to Deliberate Planning - (3/20/2025) | 0.5\nIS-238 | Critical Concepts of Supply Chain Flow and Resilience - (6/8/2022) | 0.2\nIS-240.c | Leadership and Influence - (8/13/2021) | 0.3\nIS-241.c | Decision Making and Problem Solving - (8/13/2021) | 0.2\n\nSource: FEMA Emergency Management Institute, https://training.fema.gov/is/crslist.aspx\n"
+    },
+    {
+      "contentHash": "75303467c30a8d0b460a54ccd956b305bbe438fb4832861cef7e61ac8a60b973",
+      "source": "corpus/is-course-list-page3.txt",
+      "content": "Federal Emergency Management Agency\nEmergency Management Institute — Independent Study Program (IS)\nISP Course List, page 3 of 9\n\nCourse Code | Course Title | CEUs\nIS-242.c | Effective Communication - (8/13/2021) | 0.8\nIS-244.b | Developing and Managing Volunteers - (3/29/2013) | 0.4\nIS-245.c | Introduction to the Federal Priorities and Allocations System - (8/9/2024) | 0.1\nIS-246.25 | Implementing the Federal Priorities and Allocations System (FPAS) - (1/23/2025) | 0.3\nIS-247.c | Integrated Public Alert and Warning System (IPAWS) for Alert Originators - (6/3/2024) | 0.2\nIS-251.b | Integrated Public Alert and Warning System (IPAWS) for Alerting Administrators - (7/25/2024) | 0.2\nIS-271.a | Anticipating Hazardous Weather & Community Risk, 2nd Edition - (10/31/2013) | 0.9\nIS-273 | How to Read a Flood Insurance Rate Map (FIRM) - (3/10/2020) | 0.3\nIS-274 | How to Use a Flood Insurance Study (FIS) - (3/10/2020) | 0.2\nIS-284.a | Using the Substantial Damage Estimator 3.0 Tool - (9/16/2025) | 0.3\nIS-285 | Substantial Damage Estimation for Floodplain Administrators - (12/29/2025) | 0.8\nIS-288.a | The Role of Voluntary Organizations in Emergency Management - (2/12/2015) | 0.1\nIS-289 | Voluntary Agency Liaison (VAL) Overview - (6/2/2021) | 0.3\nIS-293 | Mission Assignment Overview - (2/24/2021) | 0.3\nIS-315.a | CERT and the Incident Command System (ICS) - (5/1/2020) | 0.2\n\nSource: FEMA Emergency Management Institute, https://training.fema.gov/is/crslist.aspx\n"
+    },
+    {
+      "contentHash": "ab2be4c20c0161b0f3c3e6891e6c986e3556258301f67f98ab3060dc2e3b619b",
+      "source": "corpus/nps-ae-courses.txt",
+      "content": "                                                                                                              Courses| 316\n\n\n\n\nCourses\n                                                                 producing meaningful and readable solutions (reports)\nAE\nAE0810 - Thesis Research (0 - 8)                               AE3740 - Nuclear Command, Control, and\n                                                               Communications Systems - Part I (3 - 0)\nEvery student conducting thesis research will enroll in this\ncourse.                                                        Same as SS3740 (p. 647). This course is the first of two\n                                                               courses that introduce nuclear command & control\n                                                               concepts as well as a comprehensive, technical view of the\nAE2440 - Introduction to Scientific Programming (3 - 2)        US Nuclear Command & Control & Communications (NC3)\nThis course offers an introduction to computer system          system. The first course will concentrate on deterrence\noperations and program development using NPS                   theory, command & control theory and history behind the\ncomputer facilities. The main goal of the course is to         US NC3 system, as well as an introduction to NC3 support\nprovide an overview of different structured programming        space systems.\ntechniques, along with introduction to                         Students will study international as well as domestic law &\nMATLAB/Simulink/GUIDE and to use modeling as a tool            policy guidance in relation to nuclear weapon\nfor scientific and engineering applications. The course        employment and proliferation. Nuclear close calls will be\ndiscusses the accuracy of digital computations, ways to        analyzed to identify failures in systems & procedures that\nincorporate symbolic computations, and presents                must be avoided in the future. Students will study the\nnumerical methods in MATLAB functions. AE2440,                 state of nuclear weapons worldwide and understand the\nEC2440, and SE2440 are the same course.                        US strategy to counter the various nuclear threats.\nPrerequisite: Knowledge of single variable calculus and        Students will begin a comprehensive study of the US NC3\nmatrix algebra..                                               system, which will continue in the second course.\nCourse Learning Outcomes:                                      Prerequisite: SS3011 (or experience with orbital\n                                                               mechanics), SS3613 (or experience with satellite\nAt the completion of the course students will be able to:      communications and link budgets). Cross-Listed as: Same\n• Perform matrix analysis                                      as SS3740. Security Clearance Required: Secret.\n• Formulate algorithms to solve problems numerically           Course Learning Outcomes:\n• Recognize engineering applications of the various            • Understanding of Nuclear Command and Control\n   numerical methods;                                             Systems: Develop a comprehensive understanding of\n• Solve numerical problems in                                     the principles and concepts underlying nuclear\n    • identifying roots of equations                              command, control, and communications (NC3) systems,\n    • finding solutions of linear simultaneous equations          including their architecture, functions, and operational\n    • interpolating values of a dependent variable given a        requirements.\n       set of discrete measurements                            • Knowledge of Nuclear Deterrence Policy: Gain\n    • approximating the differential or integral of an            knowledge of nuclear deterrence policy, including the\n       unknown function given a set of                            role of NC3 systems in maintaining strategic stability,\n       discrete measurements from the function                    crisis management, and arms control agreements.\n    • finding solutions to differential equations              • Technical Proficiency in NC3 Systems: Acquire technical\n                                                                  proficiency in the design, operation, and maintenance\n    • describing data graphically and computing                   of NC3 systems, including communication networks,\n       important characteristics of sample measurements           command centers, and nuclear weapon platforms.\n    • making basic statistical computations, and               • Risk Management and Security: Understand the\n    • fitting a curve or a model to data                          importance of risk management and security in NC3\n• Understand the limitations of each                              systems, including cybersecurity measures, physical\n   numerical method, especially the conditions under              security protocols, and safeguards to prevent\n   which they may fail to converge to a solution                  unauthorized access or tampering.\n• Model simple systems by differential equations, block        • Interoperability and Integration: Learn about the\n   diagrams, and transfer functions                               interoperability and integration of NC3 systems with\n• Develop and run continuous and discrete Simulink                allied and partner nations, as well as with other\n   models                                                         components of national defense infrastructure, to\n• Use MATLAB proficiently for scientific and engineering          ensure effective coordination and response in crisis\n   applications including writing script and function files,      situations.\n   2-D and 3-D plotting, programming (flow control), and       • Emergency Response and Continuity of\n\f                                                                                                                Courses| 317\n\n\n\n  Operations: Develop skills in emergency response              AE3804 - Thermal Control of Spacecraft (3 - 2)\n  planning and continuity of operations (COOP) for NC3          A solid foundation in heat transfer is the basis for design,\n  systems, including procedures for maintaining                 testing, operation and evaluation of spacecraft thermal\n  communication and command capabilities under                  control systems. Therefore, the course examines the three\n  various threat scenarios.                                     fundamental modes of heat transfer (conduction,\n• Ethical and Legal Considerations: Consider ethical and        convection and radiation) singly and in combination in one\n  legal considerations related to the use of nuclear            and two dimensions, in unsteady conditions, and involving\n  weapons and NC3 systems, including adherence to               phase changes, with emphasis on applications to\n  international treaties, laws of armed conflict, and           spacecraft design. The course examines thermal\n  principles of civilian control over the military.             environments, thermal design, thermal testing, thermal\nAE3741 - Nuclear Command, Control, and                          operation, and integration of thermal design into the\nCommunications Systems - Part II (3 - 0)                        overall spacecraft systems. Also considered are unique\n                                                                problems and solutions in spacecraft design integration of\nSame as SS3741 (p. 648). This course is the second of two       thermal control systems. PREREQUISITES: None.\ncourses that introduce nuclear command & control\nconcepts as well as a comprehensive, technical view of the\nUS Nuclear Command & Control & Communications (NC3)             Course Learning Outcomes:\nsystem. There will be a large emphasis on future trends         • Make students proficient in spacecraft thermal design.\nand vulnerabilities, which must be considered for future        • Discern the three modes of heat transfer: conduction,\nsystems.                                                          convection, and radiation. Differentiate how and when\nStudents will understand theory of Command & Control              to apply them either singularly or in combination in\n(C2) and operation of highly reliable systems, methods            spacecraft design.\nused protect and secure these systems in the extreme            • Analyze spacecraft processes and devices\nadverse environments and ensure their reliability.                that utilize heat transfer.\nPrerequisite: SS3740 (NC^3 Systems Part I). Cross-Listed        • Integrate thermal control concepts into spacecraft\nas: Same as SS3741. Security Clearance Required: Secret.          system design analyses.\nCourse Learning Outcomes:                                       • Explain different thermal control techniques - passive\n• Advanced Understanding of NC3 Systems: Develop an               and active approaches - and their practical implications\n   advanced understanding of nuclear command, control,            on spacecraft.\n   and communications (NC3) systems, building upon              • Discuss typical thermal designs, testing, or applications\n   foundational knowledge from Part I, with a focus on            on existing spacecraft, and be able to follow and\n   more complex architectures, protocols, and operational         critique thermal design case studies on spacecraft.\n   scenarios.                                                   AE3811 - Space Systems Laboratory (2 - 2)\n• Command and Control Decision-Making: Analyze and\n                                                                This course covers principles of spacecraft test programs,\n   evaluate command and control decision-making\n   processes within NC3 systems, including the roles and        test philosophies and requirements of commercial, NASA,\n   responsibilities of key stakeholders, decision cycles, and   military programs, and evaluation as a team of a given\n   escalation procedures.                                       spacecraft program test requirements .It covers\n                                                                component, subsystem, and system level tests.\n• Strategic Communication Skills: Develop advanced skills       Environmental tests cover static, sinusoidal, acoustic,\n   in strategic communication within the context of             random, shock, modal, thermal balance and thermal\n   nuclear operations, including crisis communication           vacuum tests. The course covers experiments in Fltsatcom\n   strategies, diplomatic communication, and public             Laboratory on satellite performance and other spacecraft\n   messaging related to nuclear policy and posture.             test beds. The course also covers test effectiveness and\n• Crisis Management and Decision Support: Acquire skills        history of on-orbit failures.\n   in crisis management and decision support tools              Prerequisite: AE3840.\n   relevant to NC3 systems, including scenario-based\n   planning, risk assessment, and decision analysis             Course Learning Outcomes:\n   techniques for rapid and effective response to nuclear       At the completion of the course students will be able to:\n   threats.                                                     • Explain basic principles of spacecraft testing, such as\n• Advanced Cybersecurity Measures: Explore advanced                thermal vacuum, thermal balance, sinusoidal vibration,\n   cybersecurity measures and techniques to safeguard              acoustic, static, shock, and electrostatic discharge\n   NC3 systems against cyber threats, including intrusion          tests.\n   detection, incident response, and resilience strategies      • Explain different levels of testing, development,\n   to maintain operational integrity.                              qualification, protoflight, acceptance and test margins.\n                                                                • Explain component and subsystem\n                                                                   qualification, protoflight, and acceptance tests.\n\f"
+    }
+  ],
+  "gold": [
+    {
+      "contentHash": "9e4d57b62be5e12ff2bc8861a5be891b331794ff372f070524e99f94c08ef25c",
+      "entityType": "catalogCourse",
+      "entities": [
+        {
+          "subject_code": "JO",
+          "course_number": "5510",
+          "course_code": "JO5510",
+          "title": "Joint Air Operations",
+          "description": "The Joint Air Primer course educates officers and civilians in the fundamental concepts, principles, and doctrine required to publish the air portion of the joint/combined campaign plan. There are four areas of instruction built around specific learning objectives: air component planning fundamentals, the Joint Planning Process for Air ( JPPA), which incorporates operational design, the air component planning exercise, and a writing practicum.",
+          "unit_of_measurement": "Credit Hour",
+          "credit_type": "UNKNOWN",
+          "credits_min": "1",
+          "credits_max": "1"
+        },
+        {
+          "subject_code": "MT",
+          "course_number": "5520",
+          "course_code": "MT5520",
+          "title": "Foundations of Military Theory",
+          "description": "Foundations of Military Theory introduces military theory, addressing both the nature and character of war. It examines the theoretical writings of classical military theorists, as well as the evolution of warfare and military thought over the last two centuries. The course explores several of the most outstanding historical cases of military innovation, assessing the utility of military theories across the military domains and the range of military operations. In applying military theory to contemporary security challenges, students will be able to better anticipate and respond to operational problems throughout the continuum of competition in this age of strategic competition.",
+          "unit_of_measurement": "Credit Hours",
+          "credit_type": "UNKNOWN",
+          "credits_min": "3",
+          "credits_max": "3"
+        },
+        {
+          "subject_code": "LP",
+          "course_number": "5510",
+          "course_code": "LP5510",
+          "title": "Leadership and the Profession of Arms",
+          "description": "This course seeks to produce self-aware graduates with increased capacity to lead ethically, understand organizational behavior, and excel in complex and novel circumstances. In the first phase, students conduct guided inquiry into their own nature as leaders, and in three subsequent phases they investigate skills critical to tomorrow’s leadership demands, with special emphasis on the context of great power competition. In the final phase of this course, students will apply leadership studies through analysis of organizational culture and organizational leadership. The course will familiarize students with principles of creativity, innovation, and design methodology and how they relate to military adaptation. Students will understand and analyze how leadership studies informs decision-making in the profession of arms.",
+          "unit_of_measurement": "Credit Hours",
+          "credit_type": "UNKNOWN",
+          "credits_min": "3",
+          "credits_max": "3"
+        },
+        {
+          "subject_code": "AO",
+          "course_number": "5520",
+          "course_code": "AO5520",
+          "title": "Airpower Strategy and Operations",
+          "description": "Airpower Strategy and Operations examines the emergence and development of airpower as a strategic and operational instrument across the competition continuum. This course analyzes the development of key ideas, capabilities, organizations, practices, and limitations that framed the conduct of air warfare in the twentieth century as airmen adapted and innovated rapidly in the air domain. The course shows how these events continue to inform debates about airpower’s purpose, utility, and effectiveness. Course readings, lectures, and seminar discussions will cultivate adaptive leaders and critical airpower thinkers by challenging officers to improve their ability to lead in complex, uncertain times while making ethical decisions with the ultimate goal of applying airpower in a joint context to serve national strategic objectives.",
+          "unit_of_measurement": "Credit Hours",
+          "credit_type": "UNKNOWN",
+          "credits_min": "3",
+          "credits_max": "3"
+        },
+        {
+          "subject_code": "NS",
+          "course_number": "5510",
+          "course_code": "NS5510",
+          "title": "National Security",
+          "description": "International Security provides a comprehensive overview of the context in which states and non-state actors engage the international community, employ their instruments of power, and pursue their interests. The course introduces traditional paradigms of International Relations (IR) to provide a foundation for considering great power competition over time, and the current opportunities and challenges to U.S. policy in the emerging strategic environment. These course concepts are then applied to U.S. near-peer competitors and other strategic security concerns including China, Russia, Iran, North Korea, and non-state challenges. Students develop interpretations and responses to international security issues systematically. The course allows students the opportunity to cultivate and refine skills for advising senior leaders on meeting future security threats.",
+          "unit_of_measurement": "Credit Hours",
+          "credit_type": "UNKNOWN",
+          "credits_min": "3",
+          "credits_max": "3"
+        },
+        {
+          "subject_code": "CW",
+          "course_number": "5520",
+          "course_code": "CW5520",
+          "title": "Contemporary and Emerging Warfare",
+          "description": "Contemporary and Emerging Warfare fosters critical thinking about modern warfare, airpower, joint operations, strategic guidance, and 21st century operational environments. It examines the capabilities and limitations of airpower in contemporary and emerging conflicts and gives students an understanding of how the modern joint force operates in all domains of war. The course provides an in-depth analysis of contemporary conflict as well as friendly and adversary military capabilities, modern theories of war, and methods of employment. The course is routinely updated to ensure that emerging technologies, operational concepts, and strategic challenges are integrated to meet the needs of future commanders and staff officers.",
+          "unit_of_measurement": "Credit Hours",
+          "credit_type": "UNKNOWN",
+          "credits_min": "3",
+          "credits_max": "3"
+        },
+        {
+          "subject_code": "LC",
+          "course_number": "5520",
+          "course_code": "LC5520",
+          "title": "Leadership in Command",
+          "description": "This course seeks to produce self-aware graduates with increased capacity to lead ethically, understand organizational behavior, and excel in complex and novel circumstances. In the first phase, students conduct guided inquiry into their own nature as leaders, and in three subsequent phases they investigate skills critical to tomorrow’s leadership demands, with special emphasis on the context of great power competition.",
+          "unit_of_measurement": "Credit Hours",
+          "credit_type": "UNKNOWN",
+          "credits_min": "2",
+          "credits_max": "2"
+        },
+        {
+          "subject_code": "JC",
+          "course_number": "5520",
+          "course_code": "JC5520",
+          "title": "Joint Campaigning",
+          "description": "The Joint Campaigning ( JC) course is designed to demonstrate, at the operational level, how the U.S. Joint force organizes, deploys, employs, sustains, and redeploys military capabilities in support of national interests across the range of military operations in an era of Strategic Competition. The primary purpose of the JC course is to comprehend and analyze how we, the Joint force, go to war and prevail. The course will equip military and interagency professionals with skills to articulate and influence the application of the military instrument of power, to provide commanders with options for the use of military force in support of national interests. Understanding operational art and design is essential for the military professional, no matter their specialty. Understanding operational context and strategic goals are necessary to properly plan and execute military operations in the modern geopolitical arena where Russia, China, and other state and non-state adversaries shape a continuum of competition in the international system. It is also imperative to understand how the U.S. military uses the Joint Planning Process to solve operational problems in a volatile, uncertain, complex, or ambiguous environment.",
+          "unit_of_measurement": "Credit Hours",
+          "credit_type": "UNKNOWN",
+          "credits_min": "6",
+          "credits_max": "6"
+        },
+        {
+          "subject_code": "WG",
+          "course_number": "5510",
+          "course_code": "WG5510",
+          "title": "Wargame",
+          "description": "The capstone Wargame course allows students to execute their selected COA from JC’s Pacific Endeavor Exercise against an adaptive adversary. Students will deepen their operational problem-solving skills while analyzing challenges and opportunities facing the military instrument in the continuum of competition, conflict, and war in the 21st century.",
+          "unit_of_measurement": "Credit Hour",
+          "credit_type": "UNKNOWN",
+          "credits_min": "1",
+          "credits_max": "1"
+        }
+      ]
+    },
+    {
+      "contentHash": "b4c885e9bc1ab6f35e8bb79f773b649d42360ff98fa93d3c0397f6b7a85b7f1c",
+      "entityType": "courseDetail",
+      "entities": [
+        {
+          "code": "IS-100.C",
+          "title": "Introduction to the Incident Command System, ICS 100",
+          "description": "ICS 100, Introduction to the Incident Command System, introduces the Incident Command System (ICS) and provides the foundation for higher level ICS training. This course describes the history, features and principles, and organizational structure of the Incident Command System. It also explains the relationship between ICS and the National Incident Management System (NIMS).",
+          "prerequisites": "None",
+          "creditsValue": "0.2",
+          "creditUnit": "CEU",
+          "courseLength": "2 hours"
+        }
+      ]
+    },
+    {
+      "contentHash": "febdca659c61e47b599382ce3baf53cad56758a5ea10d373711f769f89044fc1",
+      "entityType": "courseDetail",
+      "entities": [
+        {
+          "code": "IS-700.B",
+          "title": "An Introduction to the National Incident Management System",
+          "description": "This course provides an overview of the National Incident Management System (NIMS). The National Incident Management System defines the comprehensive approach guiding the whole community - all levels of government, nongovernmental organizations (NGO), and the private sector - to work together seamlessly to prevent, protect against, mitigate, respond to, and recover from the effects of incidents. The course provides learners with a basic understanding of NIMS concepts, principles, and components.",
+          "prerequisites": "none",
+          "creditsValue": "0.4",
+          "creditUnit": "CEU",
+          "courseLength": "3.5 hours"
+        }
+      ]
+    },
+    {
+      "contentHash": "4c316feb1c42ab28aaba4c9ba640d31746ac2a90e1b174037dc77eea22061a32",
+      "entityType": "catalogCourse",
+      "entities": [
+        {
+          "subject_code": "ACCT",
+          "course_number": "203",
+          "course_code": "ACCT 203",
+          "title": "Financial Accounting",
+          "description": "The study of the theories of accounting valuation, their effect on the financial condition of a business and the analysis and presentation of the financial data in the journal, ledger and financial statements according to GAAP (Generally Accepted Accounting Principles).",
+          "unit_of_measurement": "credit hours",
+          "prerequisites": "MATH 101 and ENGL 101.",
+          "credit_type": "UNKNOWN",
+          "credits_min": "3",
+          "credits_max": "3"
+        },
+        {
+          "subject_code": "ACCT",
+          "course_number": "204",
+          "course_code": "ACCT 204",
+          "title": "Managerial Accounting",
+          "description": "A study of partnership and corporate capital structures and related reporting requirements. This course also develops a framework for the decision-making processes of management by presenting cash flow statements, the ratios used in the analysis of financial statements, and the basic principles of accounting in manufacturing.",
+          "unit_of_measurement": "credit hours",
+          "prerequisites": "MATH 101, ENGL 101, and ACCT 203.",
+          "credit_type": "UNKNOWN",
+          "credits_min": "3",
+          "credits_max": "3"
+        },
+        {
+          "subject_code": "ACCT",
+          "course_number": "302",
+          "course_code": "ACCT 302",
+          "title": "Cost Accounting",
+          "description": "The study of an accountant’s role in an organization and of the manager’s decisions based on cost accounting systems. Topics include cost-volume-profit relationships, job and process-based costing, standard costs, master and flexible budgets, performance evaluation, and differential and capital investment analysis.",
+          "unit_of_measurement": "credit hours",
+          "prerequisites": "MATH 101, ENGL 101, ACCT 203, and ACCT 204.",
+          "credit_type": "UNKNOWN",
+          "credits_min": "3",
+          "credits_max": "3"
+        },
+        {
+          "subject_code": "AIS",
+          "course_number": "102",
+          "course_code": "AIS 102",
+          "title": "American Indian Issues I",
+          "description": "An overview of current and historical issues which have resulted in policies and regulations affecting American Indians and Alaska Natives. The issues include: education, treaties, sovereignty and self- determination, religions, natural resources, legislation, jurisdiction, reservation and/or urban status, federal trust relationship, tribal economics and enterprises, American Indian policy, federal recognition, and current issues both regional and local.",
+          "unit_of_measurement": "credit hours",
+          "credit_type": "UNKNOWN",
+          "credits_min": "3",
+          "credits_max": "3"
+        },
+        {
+          "subject_code": "AIS",
+          "course_number": "110",
+          "course_code": "AIS 110",
+          "title": "History of North American Indian Tribes",
+          "description": "Introductory survey of the origin, evolution, and distribution of Indians throughout North America, location of tribes in historic times, their relationships to one another, and their responses to white penetration of the continent. Emphasis on American Indian leadership and major contributions of American Indian people to American society.",
+          "unit_of_measurement": "credit hours",
+          "credit_type": "UNKNOWN",
+          "credits_min": "3",
+          "credits_max": "3"
+        },
+        {
+          "subject_code": "AIS",
+          "course_number": "240",
+          "course_code": "AIS 240",
+          "title": "The Boarding School Experience",
+          "description": "Surveys the origin and impact of the boarding schools established for Native youth beginning by the 17th century. Explores colonial influences, federal Indian policies, traditional education, student experiences and other key factors.",
+          "unit_of_measurement": "credit hours",
+          "prerequisites": "AIS 102 or AIS 110.",
+          "credit_type": "UNKNOWN",
+          "credits_min": "3",
+          "credits_max": "3"
+        },
+        {
+          "subject_code": "AIS",
+          "course_number": "270",
+          "course_code": "AIS 270",
+          "title": "History of North American Indian Tribes",
+          "description": "The course examines the interactions between Indigenous peoples, Spaniards, Mexicans, and Euro Americans, and it will emphasize themes and issues concerning colonialism, race and ethnicity, gender, economics, the natural environment, and violence.",
+          "unit_of_measurement": "credit hours",
+          "prerequisites": "AIS 102 or HIST 101 or HIST 102.",
+          "credit_type": "UNKNOWN",
+          "credits_min": "3",
+          "credits_max": "3"
+        },
+        {
+          "subject_code": "AIS",
+          "course_number": "291",
+          "course_code": "AIS 291",
+          "title": "Vine Deloria, Jr.: Indigenous Iconoclast",
+          "description": "This course will offer a critical survey of the major contributions of arguably the most significant American Indian thinker in the 20th century. The course will challenge students to understand, analyze and critically explore Deloria’s key ideas.",
+          "unit_of_measurement": "credit hours",
+          "prerequisites": "ENGL 101.",
+          "credit_type": "UNKNOWN",
+          "credits_min": "3",
+          "credits_max": "3"
+        },
+        {
+          "subject_code": "AIS",
+          "course_number": "301",
+          "course_code": "AIS 301",
+          "title": "Native/Western Views of Nature",
+          "description": "Native and Western Views of Nature examines the convergences and divergences between Western and Indigenous North American perceptions, attitudes and practices with respect to the natural world. The course consists of a comparative examination of the institution of modern Western Science and what scholars today recognize as traditional ecological or environmental knowledge (TEK). The course suggests that some viable and reliable knowledge can be gained by serious examination of the practices and methods of knowledge acquisition of native peoples. It also suggests Native peoples may be less at odds with some developments in contemporary Western science, than Western scientists trained a generation or two ago.",
+          "unit_of_measurement": "credit hours",
+          "prerequisites": "BIOL 101.",
+          "credit_type": "UNKNOWN",
+          "credits_min": "3",
+          "credits_max": "3"
+        },
+        {
+          "subject_code": "AIS",
+          "course_number": "311",
+          "course_code": "AIS 311",
+          "title": "Introduction to American Indian Studies: American Indian Issues II",
+          "description": "Introduces students to the American Indian studies (AIS) discipline, but also challenges the standard assumptions and practice the discipline has about research, academic writing, education, and critical thinking. Students will look at a) what has gone on before and is currently happening in AIS; b) what can happen (posing questions and alternatives to standard academic and AIS approaches and practices); and c) what should happen (individual/student responsibility and action). By developing an understanding of the historical context that has produced the modern day AIS discipline, students will be able to develop skills and knowledge in critical thinking and writing that will enable them to address current issues facing the AIS discipline and any American Indian pursuing an academic degree.",
+          "unit_of_measurement": "credit hours",
+          "prerequisites": "AIS 102 or AIS 110 and Indigenous and American Indian Studies major.",
+          "credit_type": "UNKNOWN",
+          "credits_min": "3",
+          "credits_max": "3"
+        },
+        {
+          "subject_code": "AIS",
+          "course_number": "312",
+          "course_code": "AIS 312",
+          "title": "American Indian Experience in the 20th Century",
+          "description": "A sophomore/junior level course providing students with the opportunity to experience history as told by American Indian elders representing diverse geographic regions and tribal traditions. This course provides an extended study of American Indians in the twentieth century using a “contextualized chronology” approach in which a rigorous analysis of early 20th century government policy and history is paralleled with oral history interviews from the Haskell Indian Nations Oral History Project.",
+          "unit_of_measurement": "credit hours",
+          "prerequisites": "AIS 110.",
+          "credit_type": "UNKNOWN",
+          "credits_min": "3",
+          "credits_max": "3"
+        },
+        {
+          "subject_code": "AIS",
+          "course_number": "313",
+          "course_code": "AIS 313",
+          "title": "Indigenous American Experience since 1890",
+          "description": "This course provides for an extended study of North American Indigenous peoples in the post 1890 era. The course will explore the social/ cultural experience of Indigenous peoples through their own histories, government policy, economics, and tribal sovereignty perspectives.",
+          "unit_of_measurement": "credit hours",
+          "prerequisites": "AIS 110.",
+          "credit_type": "UNKNOWN",
+          "credits_min": "3",
+          "credits_max": "3"
+        },
+        {
+          "subject_code": "AIS",
+          "course_number": "320",
+          "course_code": "AIS 320",
+          "title": "Environmental Protection in Indian Country",
+          "description": "Examines the nature and scope of tribal sovereignty and the interplay between tribal sovereignty, environmental protection, and tribal culture. Criteria to consider when developing tribal environmental protection programs and key environmental issues facing tribes will be studies throughout the semester.",
+          "unit_of_measurement": "credit hours",
+          "prerequisites": "Junior or Senior standing and American Indian Studies major.",
+          "credit_type": "UNKNOWN",
+          "credits_min": "3",
+          "credits_max": "3"
+        },
+        {
+          "subject_code": "AIS",
+          "course_number": "321",
+          "course_code": "AIS 321",
+          "title": "Human Behavior in American Indian Communities",
+          "description": "Course examines human behavior issues within American Indian communities using a social system approach. The course will provide students with a frame of reference for understanding the effect of social, political and cultural dynamics on the behavior of Indigenous people and the overall functioning of social structures within First Nations communities. This course will increase student’s understanding of human behavior and provide a base for effective social work practice.",
+          "unit_of_measurement": "credit hours",
+          "prerequisites": "SW 101 and SW 110 or SW 201.",
+          "credit_type": "UNKNOWN",
+          "credits_min": "3",
+          "credits_max": "3"
+        }
+      ]
+    },
+    {
+      "contentHash": "8614a747e62f4dde73ab61ad52da60e3e33cd952b76b451c7efc28b8c4c947c9",
+      "entityType": "course",
+      "entities": [
+        {
+          "code": "IS-5.a",
+          "title": "An Introduction to Hazardous Materials",
+          "releaseDate": "10/31/2013",
+          "creditsValue": "1",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-10.a",
+          "title": "Animals in Disasters: Awareness and Preparedness",
+          "releaseDate": "10/2/2015",
+          "creditsValue": "0.4",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-11.a",
+          "title": "Animals in Disasters: Community Planning",
+          "releaseDate": "10/2/2015",
+          "creditsValue": "0.4",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-13",
+          "title": "NDEMU Conduct and Behavior",
+          "releaseDate": "4/26/2024",
+          "creditsValue": "0",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-15.b",
+          "title": "Special Events Contingency Planning for Public Safety Agencies",
+          "releaseDate": "10/31/2013",
+          "creditsValue": "0.4",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-26",
+          "title": "Guide to Points of Distribution",
+          "releaseDate": "8/11/2010",
+          "creditsValue": "0.4",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-27",
+          "title": "Orientation to FEMA Logistics",
+          "releaseDate": "10/31/2013",
+          "creditsValue": "0.4",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-29.a",
+          "title": "Public Information Officer Awareness",
+          "releaseDate": "8/5/2019",
+          "creditsValue": "0.7",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-30.b",
+          "title": "Mitigation eGrants System for the Subgrant Applicant",
+          "releaseDate": "1/10/2018",
+          "creditsValue": "0.3",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-31.b",
+          "title": "Mitigation eGrants System for the Applicant",
+          "releaseDate": "1/10/2018",
+          "creditsValue": "0.5",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-36.a",
+          "title": "Preparedness for Child Care Providers",
+          "releaseDate": "10/1/2021",
+          "creditsValue": "0.2",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-42.a",
+          "title": "Social Media in Emergency Management",
+          "releaseDate": "8/24/2021",
+          "creditsValue": "0.3",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-45",
+          "title": "Continuous Improvement (CI) Overview",
+          "releaseDate": "7/13/2020",
+          "creditsValue": "0.1",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-66",
+          "title": "Preparing the Nation for Space Weather Events",
+          "releaseDate": "9/19/2022",
+          "creditsValue": "0.2",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-75",
+          "title": "Military Resources in Emergency Management",
+          "releaseDate": "2/25/2011",
+          "creditsValue": "0.2",
+          "creditUnit": "CEU"
+        }
+      ]
+    },
+    {
+      "contentHash": "b3e4512e2c1bd37748df66c1947631e2d32aaef13bd37a50c6bb7a875d529665",
+      "entityType": "course",
+      "entities": [
+        {
+          "code": "IS-100.c",
+          "title": "Introduction to the Incident Command System, ICS 100",
+          "releaseDate": "6/25/2018",
+          "creditsValue": "0.2",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-102.c",
+          "title": "Preparing for Federal Disaster Operations: FEMA Response Partners",
+          "releaseDate": "10/31/2013",
+          "creditsValue": "0.1",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-111.a",
+          "title": "Livestock in Disasters",
+          "releaseDate": "10/31/2013",
+          "creditsValue": "0.4",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-120.c",
+          "title": "An Introduction to Exercises",
+          "releaseDate": "2/12/2018",
+          "creditsValue": "0.3",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-130.a",
+          "title": "How to be an Exercise Evaluator",
+          "releaseDate": "2/12/2018",
+          "creditsValue": "0.3",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-144.a",
+          "title": "TERT Basic Course",
+          "releaseDate": "6/3/2021",
+          "creditsValue": "0.3",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-200.c",
+          "title": "Basic Incident Command System for Initial Response, ICS-200",
+          "releaseDate": "3/11/2019",
+          "creditsValue": "0.4",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-201.a",
+          "title": "Forms Used for the Development of the Incident Action Plan and Incident Management",
+          "releaseDate": "5/17/2024",
+          "creditsValue": "0.4",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-212.b",
+          "title": "Introduction to Unified Hazard Mitigation Assistance (HMA)",
+          "releaseDate": "12/7/2015",
+          "creditsValue": "0.3",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-230.e",
+          "title": "Fundamentals of Emergency Management",
+          "releaseDate": "6/15/2021",
+          "creditsValue": "0.6",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-235.c",
+          "title": "Emergency Planning",
+          "releaseDate": "12/15/2015",
+          "creditsValue": "0.5",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-236",
+          "title": "Introduction to Deliberate Planning",
+          "releaseDate": "3/20/2025",
+          "creditsValue": "0.5",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-238",
+          "title": "Critical Concepts of Supply Chain Flow and Resilience",
+          "releaseDate": "6/8/2022",
+          "creditsValue": "0.2",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-240.c",
+          "title": "Leadership and Influence",
+          "releaseDate": "8/13/2021",
+          "creditsValue": "0.3",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-241.c",
+          "title": "Decision Making and Problem Solving",
+          "releaseDate": "8/13/2021",
+          "creditsValue": "0.2",
+          "creditUnit": "CEU"
+        }
+      ]
+    },
+    {
+      "contentHash": "75303467c30a8d0b460a54ccd956b305bbe438fb4832861cef7e61ac8a60b973",
+      "entityType": "course",
+      "entities": [
+        {
+          "code": "IS-242.c",
+          "title": "Effective Communication",
+          "releaseDate": "8/13/2021",
+          "creditsValue": "0.8",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-244.b",
+          "title": "Developing and Managing Volunteers",
+          "releaseDate": "3/29/2013",
+          "creditsValue": "0.4",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-245.c",
+          "title": "Introduction to the Federal Priorities and Allocations System",
+          "releaseDate": "8/9/2024",
+          "creditsValue": "0.1",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-246.25",
+          "title": "Implementing the Federal Priorities and Allocations System (FPAS)",
+          "releaseDate": "1/23/2025",
+          "creditsValue": "0.3",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-247.c",
+          "title": "Integrated Public Alert and Warning System (IPAWS) for Alert Originators",
+          "releaseDate": "6/3/2024",
+          "creditsValue": "0.2",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-251.b",
+          "title": "Integrated Public Alert and Warning System (IPAWS) for Alerting Administrators",
+          "releaseDate": "7/25/2024",
+          "creditsValue": "0.2",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-271.a",
+          "title": "Anticipating Hazardous Weather & Community Risk, 2nd Edition",
+          "releaseDate": "10/31/2013",
+          "creditsValue": "0.9",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-273",
+          "title": "How to Read a Flood Insurance Rate Map (FIRM)",
+          "releaseDate": "3/10/2020",
+          "creditsValue": "0.3",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-274",
+          "title": "How to Use a Flood Insurance Study (FIS)",
+          "releaseDate": "3/10/2020",
+          "creditsValue": "0.2",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-284.a",
+          "title": "Using the Substantial Damage Estimator 3.0 Tool",
+          "releaseDate": "9/16/2025",
+          "creditsValue": "0.3",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-285",
+          "title": "Substantial Damage Estimation for Floodplain Administrators",
+          "releaseDate": "12/29/2025",
+          "creditsValue": "0.8",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-288.a",
+          "title": "The Role of Voluntary Organizations in Emergency Management",
+          "releaseDate": "2/12/2015",
+          "creditsValue": "0.1",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-289",
+          "title": "Voluntary Agency Liaison (VAL) Overview",
+          "releaseDate": "6/2/2021",
+          "creditsValue": "0.3",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-293",
+          "title": "Mission Assignment Overview",
+          "releaseDate": "2/24/2021",
+          "creditsValue": "0.3",
+          "creditUnit": "CEU"
+        },
+        {
+          "code": "IS-315.a",
+          "title": "CERT and the Incident Command System (ICS)",
+          "releaseDate": "5/1/2020",
+          "creditsValue": "0.2",
+          "creditUnit": "CEU"
+        }
+      ]
+    },
+    {
+      "contentHash": "ab2be4c20c0161b0f3c3e6891e6c986e3556258301f67f98ab3060dc2e3b619b",
+      "entityType": "catalogCourse",
+      "entities": [
+        {
+          "subject_code": "AE",
+          "course_number": "0810",
+          "course_code": "AE0810",
+          "title": "Thesis Research",
+          "description": "Every student conducting thesis research will enroll in this course.",
+          "additional_attributes": "(0 - 8)"
+        },
+        {
+          "subject_code": "AE",
+          "course_number": "2440",
+          "course_code": "AE2440",
+          "title": "Introduction to Scientific Programming",
+          "description": "This course offers an introduction to computer system operations and program development using NPS computer facilities. The main goal of the course is to provide an overview of different structured programming techniques, along with introduction to MATLAB/Simulink/GUIDE and to use modeling as a tool for scientific and engineering applications. The course discusses the accuracy of digital computations, ways to incorporate symbolic computations, and presents numerical methods in MATLAB functions. AE2440, EC2440, and SE2440 are the same course.",
+          "prerequisites": "Knowledge of single variable calculus and matrix algebra.",
+          "additional_attributes": "(3 - 2)"
+        },
+        {
+          "subject_code": "AE",
+          "course_number": "3740",
+          "course_code": "AE3740",
+          "title": "Nuclear Command, Control, and Communications Systems - Part I",
+          "description": "Same as SS3740 (p. 647). This course is the first of two courses that introduce nuclear command & control concepts as well as a comprehensive, technical view of the US Nuclear Command & Control & Communications (NC3) system. The first course will concentrate on deterrence theory, command & control theory and history behind the US NC3 system, as well as an introduction to NC3 support space systems. Students will study international as well as domestic law & policy guidance in relation to nuclear weapon employment and proliferation. Nuclear close calls will be analyzed to identify failures in systems & procedures that must be avoided in the future. Students will study the state of nuclear weapons worldwide and understand the US strategy to counter the various nuclear threats. Students will begin a comprehensive study of the US NC3 system, which will continue in the second course.",
+          "prerequisites": "SS3011 (or experience with orbital mechanics), SS3613 (or experience with satellite communications and link budgets).",
+          "additional_attributes": "(3 - 0)"
+        },
+        {
+          "subject_code": "AE",
+          "course_number": "3741",
+          "course_code": "AE3741",
+          "title": "Nuclear Command, Control, and Communications Systems - Part II",
+          "description": "Same as SS3741 (p. 648). This course is the second of two courses that introduce nuclear command & control concepts as well as a comprehensive, technical view of the US Nuclear Command & Control & Communications (NC3) system. There will be a large emphasis on future trends and vulnerabilities, which must be considered for future systems. Students will understand theory of Command & Control (C2) and operation of highly reliable systems, methods used protect and secure these systems in the extreme adverse environments and ensure their reliability.",
+          "prerequisites": "SS3740 (NC^3 Systems Part I).",
+          "additional_attributes": "(3 - 0)"
+        },
+        {
+          "subject_code": "AE",
+          "course_number": "3804",
+          "course_code": "AE3804",
+          "title": "Thermal Control of Spacecraft",
+          "description": "A solid foundation in heat transfer is the basis for design, testing, operation and evaluation of spacecraft thermal control systems. Therefore, the course examines the three fundamental modes of heat transfer (conduction, convection and radiation) singly and in combination in one and two dimensions, in unsteady conditions, and involving phase changes, with emphasis on applications to spacecraft design. The course examines thermal environments, thermal design, thermal testing, thermal operation, and integration of thermal design into the overall spacecraft systems. Also considered are unique problems and solutions in spacecraft design integration of thermal control systems.",
+          "prerequisites": "None",
+          "additional_attributes": "(3 - 2)"
+        },
+        {
+          "subject_code": "AE",
+          "course_number": "3811",
+          "course_code": "AE3811",
+          "title": "Space Systems Laboratory",
+          "description": "This course covers principles of spacecraft test programs, test philosophies and requirements of commercial, NASA, military programs, and evaluation as a team of a given spacecraft program test requirements .It covers component, subsystem, and system level tests. Environmental tests cover static, sinusoidal, acoustic, random, shock, modal, thermal balance and thermal vacuum tests. The course covers experiments in Fltsatcom Laboratory on satellite performance and other spacecraft test beds. The course also covers test effectiveness and history of on-orbit failures.",
+          "prerequisites": "AE3840.",
+          "additional_attributes": "(2 - 2)"
+        }
+      ]
+    }
+  ]
+}

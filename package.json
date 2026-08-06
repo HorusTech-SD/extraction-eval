@@ -1,0 +1,45 @@
+{
+  "name": "extraction-eval",
+  "version": "0.1.0",
+  "description": "Evaluation harness for LLM-assisted structured extraction: frozen gold sets, field-level precision/recall/F1, deterministic replay, and cost accounting.",
+  "license": "Apache-2.0",
+  "author": "Horus Technology, Inc. (https://www.horustech.dev/)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HorusTech-SD/extraction-eval.git"
+  },
+  "homepage": "https://github.com/HorusTech-SD/extraction-eval#readme",
+  "bugs": "https://github.com/HorusTech-SD/extraction-eval/issues",
+  "engines": {
+    "node": ">=20"
+  },
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "demo": "tsx examples/demo/run.ts",
+    "report": "tsx examples/demo/report.ts",
+    "ingest": "tsx examples/demo/ingest.ts",
+    "lint": "prettier --check ."
+  },
+  "keywords": [
+    "llm",
+    "evaluation",
+    "extraction",
+    "benchmark",
+    "precision-recall",
+    "gold-dataset"
+  ],
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "prettier": "^3.3.3",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}

@@ -1,0 +1,688 @@
+{
+  "0490b0cdecef8621e1825243f36048e89cabb1ecbf35e9ad2859fe39a2069fa6": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 239,
+    "outputTokens": 45
+  },
+  "86cf95455262100d79b3ca280517a6312e0454b91df43360b3a5d1a0805bcfb7": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 174,
+    "outputTokens": 73
+  },
+  "9f42fe090d7a30216e84ef0818676cfe7bbe7ece9d126828396265c10b271d82": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MISMATCH",
+    "inputTokens": 282,
+    "outputTokens": 171
+  },
+  "b25dcc9b2e2f5a3fbe6d8bdb192f17d8ddfb824d91f7a47d0a9869dde642a651": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 186,
+    "outputTokens": 78
+  },
+  "bf143bcdcbdb04b9d0a517ddb1dc51cdd66d71c1dff0e37b83ce7133cc83f3d1": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 255,
+    "outputTokens": 84
+  },
+  "9e270025dbc377161adefaddb2f6e8ef28b3986aa0cd39110ddd43c01572d094": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 196,
+    "outputTokens": 92
+  },
+  "dde3e26b6620dd8e48abb81ef126a0d6abbbc20233b34d78fee047f47379496a": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 300,
+    "outputTokens": 206
+  },
+  "0c35da129844428009b8edabe8b8619f977b6a9d43b4a25562166f533b901fa4": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 265,
+    "outputTokens": 97
+  },
+  "a4ebf45043cac18282561248600881eb4d418c1e9dc38ffe5a9ecc9b1c1441a1": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 229,
+    "outputTokens": 119
+  },
+  "9ca20f2bc2e85d4f8fc7ef0b2de59cccc0ad3df2aef47ba7b6daf3fd8709d152": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 170,
+    "outputTokens": 63
+  },
+  "978e21d0189b10ae3069df5451a97f9e56808c3009e3801faa62480a5e8b4276": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 239,
+    "outputTokens": 24
+  },
+  "382b3473135da87970c3d414b2d9b813fe28792732945cc8b2067c7f3e5f626b": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 178,
+    "outputTokens": 90
+  },
+  "f380a797a629d423d1e5e29e03a7ddc7db1eb3fdfbf40ef17573005287740bdf": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 378,
+    "outputTokens": 198
+  },
+  "e938da302926fc5480c4947b22a430d13af0877d31a27b940d17f4a0754c9671": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MISMATCH",
+    "inputTokens": 162,
+    "outputTokens": 65
+  },
+  "fd9f727c54248e6ee493c4c8051f2120f3010f2ca59980649444fbf19def9c2b": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MISMATCH",
+    "inputTokens": 384,
+    "outputTokens": 363
+  },
+  "1fad2f7d1f9381d23425fd2b37550984ca9069284b31d286489f7be1297e3b38": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 184,
+    "outputTokens": 84
+  },
+  "3786705c1449dd5819f3dcbda920d247c4739f677069c8e0061e0e9eba44ae55": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MISMATCH",
+    "inputTokens": 289,
+    "outputTokens": 235
+  },
+  "4211f460ae952d5ccaade4a47935cab9d9702554ffa044b580f5d4a6a0a038bc": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 243,
+    "outputTokens": 172
+  },
+  "008f4c3923a22ef469589a53a7b5dcbb6cc99ca54f7448c248749760709a2377": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 161,
+    "outputTokens": 93
+  },
+  "f619efdf4099e21bbfb4909888f3a1c55ce031209bc77c019498de7c837b0ab8": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 239,
+    "outputTokens": 154
+  },
+  "851db325389f8ae9370c92308cc66de1a1484fe9173671a7317ab98591d9f0af": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 174,
+    "outputTokens": 78
+  },
+  "16e26b102b0053f36ef097760829dec651c363d2ec254613725122188feb422c": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 297,
+    "outputTokens": 150
+  },
+  "cfd9fae757eb7b5ddc0307b353ea09406f5752cdd8ab8eaf89dfe1a50abe1ce8": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 178,
+    "outputTokens": 81
+  },
+  "7d3fe05449a00647508633e3d7589f8eca010d7649981b3e1248b4f1b6532a60": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 281,
+    "outputTokens": 191
+  },
+  "f992c32dda13d65286a58c99c9966cdc05452ef9602fcbfb11024fa70a091036": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 153,
+    "outputTokens": 31
+  },
+  "8b3610a5169207af456f317d3776c5741299504c9fdb826b5e716833973a7059": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 325,
+    "outputTokens": 121
+  },
+  "977309b3b9f3d4b80f21ff24eefe2ac5d6829c2f827d96fc79954af95255ee10": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 153,
+    "outputTokens": 38
+  },
+  "814e301863dbc1a6a2a65eacaf82f8e7d0ffc343c280c34defa911528cdba614": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 171,
+    "outputTokens": 44
+  },
+  "cef9b4883dda983ddf79ea7bccc79fe6433bd4c6d8d684bfdee46dad0ed74f96": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 349,
+    "outputTokens": 142
+  },
+  "90280b7608191815519138147bf8e64537ba14a20f2cb1a46a62e20487b21cea": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 167,
+    "outputTokens": 45
+  },
+  "b8dfbf87d5ed014a4db6050221003c2bda20fbb8969c9fd70f2ad88fef6ac368": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 485,
+    "outputTokens": 219
+  },
+  "edfb709d60d56c08184dd7b901d43767bbae6bf1d3d6ab824bd94f6ed500ff61": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 195,
+    "outputTokens": 53
+  },
+  "e0cecf70cf96588c82f5b72906afcaa7c1f250db0ece5fdc6f37f46e944d6f11": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 397,
+    "outputTokens": 375
+  },
+  "5d839c9ae5f32ddb1fdd996184970d2ddea12e71aeb97f79dc9a1644debc28ae": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 171,
+    "outputTokens": 77
+  },
+  "42b122de6ba25edee9c5d246345a204de26ba5cf22a001c7734a9bbf9e2408bb": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 375,
+    "outputTokens": 281
+  },
+  "2f332b68377970da82f2516f84464fec840f4e5607ebe2a15df6f27583e6d44f": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MISMATCH",
+    "inputTokens": 344,
+    "outputTokens": 768
+  },
+  "504d88d724dfafff6c0289e59877d47fb8f4991d1060a53cdcfb14ded36c0d88": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 157,
+    "outputTokens": 37
+  },
+  "e0ada5a081ce54c5623d3946a53c891296f4d6d2e884f00399219afad67e56a8": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 169,
+    "outputTokens": 48
+  },
+  "6f92e177e491ead1eea1e8c01faf2a13c7753bed0e2a948e38a06ca65d9e3ac6": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 251,
+    "outputTokens": 133
+  },
+  "fb71a2044a9d4a942f06181eeb20e2bf060b3b583a59eda70ded5e0da8a28e58": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 181,
+    "outputTokens": 46
+  },
+  "9bab6d95723a299041feceeb8caf433ae0abb3630588a1799f78c91bcd2bf45d": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 191,
+    "outputTokens": 51
+  },
+  "836d7eb62f77771e0d565b140b85c07719ce4cf34fb2abdcfee093b7ce1bdfce": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MISMATCH",
+    "inputTokens": 295,
+    "outputTokens": 218
+  },
+  "dd7f1ed54cfbcca38fd97c9a104041aa706962f72e2a7ded670dc7567c0fe31b": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 165,
+    "outputTokens": 44
+  },
+  "eb2aa0101595c9c7650f12549d06caf3418a316f880fd57a012231a3b300ba4c": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 173,
+    "outputTokens": 62
+  },
+  "0eebf904e65b299b1ebaf30c485843c86262ae64cc52040c366868bd9046661b": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 237,
+    "outputTokens": 24
+  },
+  "25ddcefb9da565fef7632ca945911c3453f398d8d57da10336a48c1f134694f1": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 159,
+    "outputTokens": 39
+  },
+  "336f956f6affbc722e439667693f5213cf5589756733513a1791c036db305a48": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MISMATCH",
+    "inputTokens": 297,
+    "outputTokens": 54
+  },
+  "c590914be23e22346987346ef794099cffa2bc6e266ee121faed24e154c73f5b": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 426,
+    "outputTokens": 373
+  },
+  "5139d78969a1ad421b26df248120d7aa02bda927dddfadf53e0b162c1c940525": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 179,
+    "outputTokens": 57
+  },
+  "a9f945ded263346679afb86d3005918170130fe4a0a875ab190ec98e1e4959fe": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MISMATCH",
+    "inputTokens": 288,
+    "outputTokens": 283
+  },
+  "5230ab00911c93775c9d9f97489100f85a5cd08cebea0d7bdccf8dfe694c8e85": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 243,
+    "outputTokens": 54
+  },
+  "2364a17bc38e23ed034ef435a6d2ed12dc522e00a8c4a7858794ebdcb892e5fd": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 157,
+    "outputTokens": 37
+  },
+  "e582e3c3364d4d72b90067e9e9c84fcd476c42d74bdec0cb509ba2764baf3d26": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 169,
+    "outputTokens": 47
+  },
+  "cbdf3886b587a56f5ae60d2da4d53b773d483077602b3df80bac24673a88ed58": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 298,
+    "outputTokens": 236
+  },
+  "e3a602a58a3669a64b2362f0ac3c343c82288ae80b4e4397a5b844b82964f678": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 173,
+    "outputTokens": 59
+  },
+  "4f93a9e9dfceb7428bc57793b9f721c83ca988049d86ea007edf7bca4edd3f00": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 303,
+    "outputTokens": 115
+  },
+  "92618a89cefe69a0697130737dac0f52317e0736f6b1643061213084cd3a019d": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 365,
+    "outputTokens": 288
+  },
+  "b4601a03f65e126a2570762aaef3fd7bf41ec02b5bb45de8e94a4a4a767e2d67": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 411,
+    "outputTokens": 173
+  },
+  "c1fd1a95a08d28a69f4ffdcfcf2bccedaa4320027335fb917a93ec032750fc70": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 427,
+    "outputTokens": 53
+  },
+  "5acb38987b42c94ee2652a5470ca8eb71840f98eb09bfcf057f3827d236bcb47": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 425,
+    "outputTokens": 180
+  },
+  "e2af5c2ddd888d56ab60aeda24e605b2db6ffb459d2b0d035cd4482ac7ab7d67": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 389,
+    "outputTokens": 309
+  },
+  "29822c672cb70530a9d6a03ed062409cee9dc6508b9efc6af7441840b4f438bb": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 287,
+    "outputTokens": 41
+  },
+  "f595dfa23819a5439185a9479f0dca06316363a9a7c5fcfd7e0043c8324fee81": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 585,
+    "outputTokens": 327
+  },
+  "41f56a2a3f3bd6b8289f693eb0a5b66d6609b72749419cb8a4c96bb91e0aac53": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 273,
+    "outputTokens": 93
+  },
+  "1cd1035c9b44751becae3710853c72885f47a54dfcdb9ddfcddfee31ed0965ef": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 279,
+    "outputTokens": 104
+  },
+  "39c57ee9f42928352c219ca3bbe34a24b3cda9cdcf6b630035c329108a098912": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MISMATCH",
+    "inputTokens": 190,
+    "outputTokens": 92
+  },
+  "dc927316fd67b18e85ca576a9d24ed190581ab2269174a64189b50b6c9696acf": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MISMATCH",
+    "inputTokens": 464,
+    "outputTokens": 413
+  },
+  "4db69f7b5fed848c6b70e94b81c926ebad3724f33399d495c6546f88be9828cc": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 359,
+    "outputTokens": 146
+  },
+  "f7f022bb738dd5ce516c4d8df6fbf0178bfee92a8ac386489f74f24b44a8aeff": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 153,
+    "outputTokens": 39
+  },
+  "3cd76549dd8bb995e4f7b9e1b7e9733458204f3d0855d1ef1dd73d557f41197b": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 351,
+    "outputTokens": 333
+  },
+  "b98d63c60d60b184f64fa3d1e9e4531b31611c09dda6abcfc72ab4f018194d22": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 169,
+    "outputTokens": 50
+  },
+  "4bcf09e38a14f5b4ee86da1bc6751e563e7f23283058ba18475b4b05db87ae29": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 181,
+    "outputTokens": 74
+  },
+  "4eb8bbcd2a3909c97c6510b0e9123aef622ec375e5c058b513a5245654eea5ba": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 255,
+    "outputTokens": 155
+  },
+  "ee9583a3abdf101c1b00f9ee502933218ae8a9033aafff29925e2d0492eb694d": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 191,
+    "outputTokens": 72
+  },
+  "0661a2fa2c45cbb5e4454aa86cf459ee3febea1ad680b698bce7d2f9ba47cd70": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 299,
+    "outputTokens": 108
+  },
+  "c7683973a2074b9bbb0a139890885702a7fcc1af3d759f9c1e80fa206a2cd011": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 165,
+    "outputTokens": 44
+  },
+  "1bae42b3a5fecfe36261efee585f401e2d713ffa45ee3251941f96774967a9a0": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 173,
+    "outputTokens": 61
+  },
+  "70dfddab7187a163f1e42ccbb8736bc534df339c9925bef8cfb644732c9a6206": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 237,
+    "outputTokens": 54
+  },
+  "ed739e545bf6b8d334bc40b415235d5d20975034ae5a8687ef2a0c5b44401467": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 159,
+    "outputTokens": 50
+  },
+  "cf8e4280658706f64ed8b72f124d5750b9355c2cde9246feed69c8c2cbb838b9": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 381,
+    "outputTokens": 160
+  },
+  "53475babe421cac38fdf411d638812bf9640a67c5a86fe77eff149423605c8e5": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 159,
+    "outputTokens": 54
+  },
+  "9df1fb2ea5d569d87e8d214a6be54d623ea3059cd835db2e7cc382ca55f6dec8": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 425,
+    "outputTokens": 187
+  },
+  "b17b60e782855e0fb8c3f4537fb38a914f4bd6e26186679898de889c0a79ce9f": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 179,
+    "outputTokens": 60
+  },
+  "2c4c1bccadd0e7fdd436e0da3ae2c65da7672d748b806452140c5bfa886e2456": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 315,
+    "outputTokens": 133
+  },
+  "cd97e994f58ff0440a9ed0c07a39815ac0cb5107bc7c48de928988095b8b86b9": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 157,
+    "outputTokens": 52
+  },
+  "7e3507fe9ce780241581d3c6abf60a95241a5db323cac69a8bb040da4953a51d": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 239,
+    "outputTokens": 84
+  },
+  "fb13370cd205c1d5a1a95ab7cc3e8782ab6683123df15a47f76d485fa2dd13fd": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 169,
+    "outputTokens": 62
+  },
+  "7387cf94a7cf831ba97303c84f6f0501c8d1af6775986ff02b2cc70a68af9889": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 296,
+    "outputTokens": 207
+  },
+  "17aa279f55238edefee00af8497535840162889963f9f8a3c9230161b6b1b647": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 173,
+    "outputTokens": 54
+  },
+  "ad999c2c07ef43b06de655551fc3b8354a22ab58cc8867e2323fa4c125ce8eaf": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 195,
+    "outputTokens": 87
+  },
+  "e6821569629fa8df7e15cc6b236bb1d0c1edd9dcc7e0b0e6185980ea36f0088f": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 171,
+    "outputTokens": 120
+  },
+  "4026093c6c6484445e5488d4502f74942e2b767eb3f6b78cb9649ad50b88ecf8": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 351,
+    "outputTokens": 156
+  },
+  "f62c3dfb91bfa0cb8d9d161495baa714978a13416df89c2eca6ae70f48a3c7ea": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 157,
+    "outputTokens": 37
+  },
+  "3d48aad0215cfee965cfa1a4dd5bade1c7befd6590495807c8289c27d569882a": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 315,
+    "outputTokens": 124
+  },
+  "9eca14dd349c43e94e8813fc03671892be309ab76e9562f1f7a2cb09e159f4aa": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 485,
+    "outputTokens": 408
+  },
+  "9ea901445e3f1cb1200cc47f89d2f8142acbbeb11b050004990cd6ba6db526ee": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 359,
+    "outputTokens": 236
+  },
+  "25a800f413574a0d0f03878b7db217594f7e05422b4d448cf9604b52ca2ef77b": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MISMATCH",
+    "inputTokens": 383,
+    "outputTokens": 92
+  },
+  "aac2ce991cca538387e3611c7a667002a4955a1cf0ec42e5c9337e6e6fd6b263": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b",
+    "response": "MATCH",
+    "inputTokens": 351,
+    "outputTokens": 172
+  }
+}

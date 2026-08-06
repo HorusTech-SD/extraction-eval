@@ -1,0 +1,22 @@
+Federal Emergency Management Agency
+Emergency Management Institute — Independent Study Program (IS)
+ISP Course List, page 1 of 9
+
+Course Code | Course Title | CEUs
+IS-5.a | An Introduction to Hazardous Materials - (10/31/2013) | 1
+IS-10.a | Animals in Disasters: Awareness and Preparedness - (10/2/2015) | 0.4
+IS-11.a | Animals in Disasters: Community Planning - (10/2/2015) | 0.4
+IS-13 | NDEMU Conduct and Behavior - (4/26/2024) | 0
+IS-15.b | Special Events Contingency Planning for Public Safety Agencies - (10/31/2013) | 0.4
+IS-26 | Guide to Points of Distribution - (8/11/2010) | 0.4
+IS-27 | Orientation to FEMA Logistics - (10/31/2013) | 0.4
+IS-29.a | Public Information Officer Awareness - (8/5/2019) | 0.7
+IS-30.b | Mitigation eGrants System for the Subgrant Applicant - (1/10/2018) | 0.3
+IS-31.b | Mitigation eGrants System for the Applicant - (1/10/2018) | 0.5
+IS-36.a | Preparedness for Child Care Providers - (10/1/2021) | 0.2
+IS-42.a | Social Media in Emergency Management - (8/24/2021) | 0.3
+IS-45 | Continuous Improvement (CI) Overview - (7/13/2020) | 0.1
+IS-66 | Preparing the Nation for Space Weather Events - (9/19/2022) | 0.2
+IS-75 | Military Resources in Emergency Management - (2/25/2011) | 0.2
+
+Source: FEMA Emergency Management Institute, https://training.fema.gov/is/crslist.aspx

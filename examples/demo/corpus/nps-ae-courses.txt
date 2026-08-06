@@ -1,0 +1,122 @@
+                                                                                                              Courses| 316
+
+
+
+
+Courses
+                                                                 producing meaningful and readable solutions (reports)
+AE
+AE0810 - Thesis Research (0 - 8)                               AE3740 - Nuclear Command, Control, and
+                                                               Communications Systems - Part I (3 - 0)
+Every student conducting thesis research will enroll in this
+course.                                                        Same as SS3740 (p. 647). This course is the first of two
+                                                               courses that introduce nuclear command & control
+                                                               concepts as well as a comprehensive, technical view of the
+AE2440 - Introduction to Scientific Programming (3 - 2)        US Nuclear Command & Control & Communications (NC3)
+This course offers an introduction to computer system          system. The first course will concentrate on deterrence
+operations and program development using NPS                   theory, command & control theory and history behind the
+computer facilities. The main goal of the course is to         US NC3 system, as well as an introduction to NC3 support
+provide an overview of different structured programming        space systems.
+techniques, along with introduction to                         Students will study international as well as domestic law &
+MATLAB/Simulink/GUIDE and to use modeling as a tool            policy guidance in relation to nuclear weapon
+for scientific and engineering applications. The course        employment and proliferation. Nuclear close calls will be
+discusses the accuracy of digital computations, ways to        analyzed to identify failures in systems & procedures that
+incorporate symbolic computations, and presents                must be avoided in the future. Students will study the
+numerical methods in MATLAB functions. AE2440,                 state of nuclear weapons worldwide and understand the
+EC2440, and SE2440 are the same course.                        US strategy to counter the various nuclear threats.
+Prerequisite: Knowledge of single variable calculus and        Students will begin a comprehensive study of the US NC3
+matrix algebra..                                               system, which will continue in the second course.
+Course Learning Outcomes:                                      Prerequisite: SS3011 (or experience with orbital
+                                                               mechanics), SS3613 (or experience with satellite
+At the completion of the course students will be able to:      communications and link budgets). Cross-Listed as: Same
+• Perform matrix analysis                                      as SS3740. Security Clearance Required: Secret.
+• Formulate algorithms to solve problems numerically           Course Learning Outcomes:
+• Recognize engineering applications of the various            • Understanding of Nuclear Command and Control
+   numerical methods;                                             Systems: Develop a comprehensive understanding of
+• Solve numerical problems in                                     the principles and concepts underlying nuclear
+    • identifying roots of equations                              command, control, and communications (NC3) systems,
+    • finding solutions of linear simultaneous equations          including their architecture, functions, and operational
+    • interpolating values of a dependent variable given a        requirements.
+       set of discrete measurements                            • Knowledge of Nuclear Deterrence Policy: Gain
+    • approximating the differential or integral of an            knowledge of nuclear deterrence policy, including the
+       unknown function given a set of                            role of NC3 systems in maintaining strategic stability,
+       discrete measurements from the function                    crisis management, and arms control agreements.
+    • finding solutions to differential equations              • Technical Proficiency in NC3 Systems: Acquire technical
+                                                                  proficiency in the design, operation, and maintenance
+    • describing data graphically and computing                   of NC3 systems, including communication networks,
+       important characteristics of sample measurements           command centers, and nuclear weapon platforms.
+    • making basic statistical computations, and               • Risk Management and Security: Understand the
+    • fitting a curve or a model to data                          importance of risk management and security in NC3
+• Understand the limitations of each                              systems, including cybersecurity measures, physical
+   numerical method, especially the conditions under              security protocols, and safeguards to prevent
+   which they may fail to converge to a solution                  unauthorized access or tampering.
+• Model simple systems by differential equations, block        • Interoperability and Integration: Learn about the
+   diagrams, and transfer functions                               interoperability and integration of NC3 systems with
+• Develop and run continuous and discrete Simulink                allied and partner nations, as well as with other
+   models                                                         components of national defense infrastructure, to
+• Use MATLAB proficiently for scientific and engineering          ensure effective coordination and response in crisis
+   applications including writing script and function files,      situations.
+   2-D and 3-D plotting, programming (flow control), and       • Emergency Response and Continuity of
+                                                                                                                Courses| 317
+
+
+
+  Operations: Develop skills in emergency response              AE3804 - Thermal Control of Spacecraft (3 - 2)
+  planning and continuity of operations (COOP) for NC3          A solid foundation in heat transfer is the basis for design,
+  systems, including procedures for maintaining                 testing, operation and evaluation of spacecraft thermal
+  communication and command capabilities under                  control systems. Therefore, the course examines the three
+  various threat scenarios.                                     fundamental modes of heat transfer (conduction,
+• Ethical and Legal Considerations: Consider ethical and        convection and radiation) singly and in combination in one
+  legal considerations related to the use of nuclear            and two dimensions, in unsteady conditions, and involving
+  weapons and NC3 systems, including adherence to               phase changes, with emphasis on applications to
+  international treaties, laws of armed conflict, and           spacecraft design. The course examines thermal
+  principles of civilian control over the military.             environments, thermal design, thermal testing, thermal
+AE3741 - Nuclear Command, Control, and                          operation, and integration of thermal design into the
+Communications Systems - Part II (3 - 0)                        overall spacecraft systems. Also considered are unique
+                                                                problems and solutions in spacecraft design integration of
+Same as SS3741 (p. 648). This course is the second of two       thermal control systems. PREREQUISITES: None.
+courses that introduce nuclear command & control
+concepts as well as a comprehensive, technical view of the
+US Nuclear Command & Control & Communications (NC3)             Course Learning Outcomes:
+system. There will be a large emphasis on future trends         • Make students proficient in spacecraft thermal design.
+and vulnerabilities, which must be considered for future        • Discern the three modes of heat transfer: conduction,
+systems.                                                          convection, and radiation. Differentiate how and when
+Students will understand theory of Command & Control              to apply them either singularly or in combination in
+(C2) and operation of highly reliable systems, methods            spacecraft design.
+used protect and secure these systems in the extreme            • Analyze spacecraft processes and devices
+adverse environments and ensure their reliability.                that utilize heat transfer.
+Prerequisite: SS3740 (NC^3 Systems Part I). Cross-Listed        • Integrate thermal control concepts into spacecraft
+as: Same as SS3741. Security Clearance Required: Secret.          system design analyses.
+Course Learning Outcomes:                                       • Explain different thermal control techniques - passive
+• Advanced Understanding of NC3 Systems: Develop an               and active approaches - and their practical implications
+   advanced understanding of nuclear command, control,            on spacecraft.
+   and communications (NC3) systems, building upon              • Discuss typical thermal designs, testing, or applications
+   foundational knowledge from Part I, with a focus on            on existing spacecraft, and be able to follow and
+   more complex architectures, protocols, and operational         critique thermal design case studies on spacecraft.
+   scenarios.                                                   AE3811 - Space Systems Laboratory (2 - 2)
+• Command and Control Decision-Making: Analyze and
+                                                                This course covers principles of spacecraft test programs,
+   evaluate command and control decision-making
+   processes within NC3 systems, including the roles and        test philosophies and requirements of commercial, NASA,
+   responsibilities of key stakeholders, decision cycles, and   military programs, and evaluation as a team of a given
+   escalation procedures.                                       spacecraft program test requirements .It covers
+                                                                component, subsystem, and system level tests.
+• Strategic Communication Skills: Develop advanced skills       Environmental tests cover static, sinusoidal, acoustic,
+   in strategic communication within the context of             random, shock, modal, thermal balance and thermal
+   nuclear operations, including crisis communication           vacuum tests. The course covers experiments in Fltsatcom
+   strategies, diplomatic communication, and public             Laboratory on satellite performance and other spacecraft
+   messaging related to nuclear policy and posture.             test beds. The course also covers test effectiveness and
+• Crisis Management and Decision Support: Acquire skills        history of on-orbit failures.
+   in crisis management and decision support tools              Prerequisite: AE3840.
+   relevant to NC3 systems, including scenario-based
+   planning, risk assessment, and decision analysis             Course Learning Outcomes:
+   techniques for rapid and effective response to nuclear       At the completion of the course students will be able to:
+   threats.                                                     • Explain basic principles of spacecraft testing, such as
+• Advanced Cybersecurity Measures: Explore advanced                thermal vacuum, thermal balance, sinusoidal vibration,
+   cybersecurity measures and techniques to safeguard              acoustic, static, shock, and electrostatic discharge
+   NC3 systems against cyber threats, including intrusion          tests.
+   detection, incident response, and resilience strategies      • Explain different levels of testing, development,
+   to maintain operational integrity.                              qualification, protoflight, acceptance and test margins.
+                                                                • Explain component and subsystem
+                                                                   qualification, protoflight, and acceptance tests.
+

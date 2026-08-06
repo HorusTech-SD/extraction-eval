@@ -1,0 +1,22 @@
+Federal Emergency Management Agency
+Emergency Management Institute — Independent Study Program (IS)
+ISP Course List, page 3 of 9
+
+Course Code | Course Title | CEUs
+IS-242.c | Effective Communication - (8/13/2021) | 0.8
+IS-244.b | Developing and Managing Volunteers - (3/29/2013) | 0.4
+IS-245.c | Introduction to the Federal Priorities and Allocations System - (8/9/2024) | 0.1
+IS-246.25 | Implementing the Federal Priorities and Allocations System (FPAS) - (1/23/2025) | 0.3
+IS-247.c | Integrated Public Alert and Warning System (IPAWS) for Alert Originators - (6/3/2024) | 0.2
+IS-251.b | Integrated Public Alert and Warning System (IPAWS) for Alerting Administrators - (7/25/2024) | 0.2
+IS-271.a | Anticipating Hazardous Weather & Community Risk, 2nd Edition - (10/31/2013) | 0.9
+IS-273 | How to Read a Flood Insurance Rate Map (FIRM) - (3/10/2020) | 0.3
+IS-274 | How to Use a Flood Insurance Study (FIS) - (3/10/2020) | 0.2
+IS-284.a | Using the Substantial Damage Estimator 3.0 Tool - (9/16/2025) | 0.3
+IS-285 | Substantial Damage Estimation for Floodplain Administrators - (12/29/2025) | 0.8
+IS-288.a | The Role of Voluntary Organizations in Emergency Management - (2/12/2015) | 0.1
+IS-289 | Voluntary Agency Liaison (VAL) Overview - (6/2/2021) | 0.3
+IS-293 | Mission Assignment Overview - (2/24/2021) | 0.3
+IS-315.a | CERT and the Incident Command System (ICS) - (5/1/2020) | 0.2
+
+Source: FEMA Emergency Management Institute, https://training.fema.gov/is/crslist.aspx

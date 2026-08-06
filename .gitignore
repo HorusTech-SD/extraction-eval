@@ -1,0 +1,31 @@
+# Dependencies & build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Secrets & credentials — never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local run artifacts
+*.log
+coverage/
+.vitest-cache/
+
+# OS & editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Claude Code — local assistant context, not part of the published harness
+.claude/
+CLAUDE.md
+docs/superpowers/
+
+# Note: docs/report.html is intentionally NOT ignored. It is a committed
+# artifact served by GitHub Pages, and tests/report-html.test.ts asserts it
+# stays in sync with the demo data.

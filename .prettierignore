@@ -1,0 +1,6 @@
+.claude/
+.idea/
+CLAUDE.md
+package-lock.json
+# generated artifact — must stay byte-identical to `npm run report` output
+docs/report.html

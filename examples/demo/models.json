@@ -1,0 +1,14 @@
+{
+  "provider": "openai-compatible",
+  "models": [
+    "openai.gpt-oss-20b",
+    "openai.gpt-oss-120b",
+    "anthropic.claude-haiku-4-5",
+    "anthropic.claude-sonnet-5"
+  ],
+  "judge": {
+    "provider": "openai-compatible",
+    "model": "openai.gpt-oss-120b"
+  },
+  "responseSource": "recorded live traffic via Bedrock Mantle (2026-08-03; openai.gpt-oss-20b, openai.gpt-oss-120b, anthropic.claude-haiku-4-5, anthropic.claude-sonnet-5; judge: openai.gpt-oss-120b)"
+}
